@@ -69,7 +69,7 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 text-[13px] text-text-muted sm:flex-row sm:items-center sm:justify-between">
           <p>
-            Â© {year} {OWNER_FULL_NAME}. All rights reserved.
+            © {year} {OWNER_FULL_NAME}. All rights reserved.
           </p>
           <p>Built with Next.js</p>
         </div>
