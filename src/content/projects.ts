@@ -29,9 +29,34 @@ export const projects: Project[] = [
     ],
     featured: true,
     status: 'live',
-    coverImage: undefined, // TODO: Owner to supply — /images/projects/ghdata-cover.jpg
+    coverImage: '/images/projects/ghdata-market.webp',
     externalUrl: 'https://ghdata-market.vercel.app/login',
     year: 2024,
+  },
+
+  {
+    slug: 'ecclesia-cms',
+    title: 'The Ecclesia CMS',
+    category: 'Church Technology · Management Systems',
+    shortDescription:
+      'A church management system built around one idea: every name known, no one forgotten.',
+    fullDescription:
+      'The Ecclesia CMS is a church management system that gives congregations a single, secure dashboard to manage their church community. It is built around the principle “Every name known. No one forgotten.”',
+    challenge:
+      'Churches often keep member records and pastoral follow-up scattered across notebooks, spreadsheets and chat groups, which makes it easy for people to be overlooked.',
+    approach:
+      'Design the system around the care of people first, with secure sign-in for church staff and a dedicated dashboard for each congregation.',
+    solution:
+      'A web-based church management platform with secure staff sign-in, a church dashboard and a demo programme for congregations that want to see it in action.',
+    role: ['Product Strategy', 'Development'],
+    outcome:
+      'A live platform available at apexkensa.tech, with demo requests open to interested churches.',
+    technologies: [{ name: 'Web application', category: 'other' }],
+    featured: true,
+    status: 'live',
+    coverImage: '/images/projects/ecclesia-cms.webp',
+    externalUrl: 'https://apexkensa.tech',
+    year: 2025,
   },
 
   {
@@ -59,7 +84,7 @@ export const projects: Project[] = [
     ],
     featured: true,
     status: 'live',
-    coverImage: undefined, // TODO: Owner to supply — /images/projects/kensa-sms-cover.jpg
+    coverImage: '/images/projects/kensa-sms.webp',
     externalUrl: 'https://kensa-sms.vercel.app/login',
     year: 2024,
   },
@@ -149,7 +174,7 @@ export const projects: Project[] = [
     technologies: [{ name: 'Web technologies', category: 'frontend' }],
     featured: false,
     status: 'live',
-    coverImage: undefined,
+    coverImage: '/images/projects/commax-healthcare.webp',
     externalUrl: 'https://commaxhealthcare.com/',
     year: 2023,
   },
@@ -175,7 +200,7 @@ export const projects: Project[] = [
     ],
     featured: false,
     status: 'live',
-    coverImage: undefined,
+    coverImage: '/images/projects/avar-logistics.webp',
     externalUrl: 'https://avar-logistics-africa.vercel.app/',
     year: 2024,
   },
@@ -199,7 +224,7 @@ export const projects: Project[] = [
     technologies: [{ name: 'Web technologies', category: 'frontend' }],
     featured: false,
     status: 'live',
-    coverImage: undefined,
+    coverImage: '/images/projects/agribiz-africa.webp',
     externalUrl: 'https://agribiz.africa',
     year: 2023,
   },

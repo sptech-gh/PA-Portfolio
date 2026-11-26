@@ -1,34 +1,30 @@
 # Prosper Ami — Portfolio
 
-A production portfolio for Prosper Ami, a Ghana-based software developer and digital product builder. The site presents selected products, case studies, services, professional experience, insights, and contact information.
+A production portfolio for Prosper Ami, a Ghana-based software developer and digital product builder. The site presents selected products, case studies, services, professional experience, and contact information.
 
 ## Highlights
 
 - Responsive portfolio and case-study experience
-- Product, service, timeline, CV, and insight content collections
+- Product, service, timeline, and CV content collections
 - SEO and Open Graph metadata
 - Downloadable CV
-- Validated contact form with Resend email delivery
+- Spam-resistant contact: WhatsApp topic picker and direct email (no public form)
 - Accessible navigation and reusable design-system components
 
 ## Technology
 
-- Next.js 16 with the App Router
 - React 19 and TypeScript
 - Tailwind CSS 4
-- MDX support for long-form content
-- React Hook Form and Zod validation
-- Resend for contact-form delivery
 - ESLint for static analysis
 
 ## Project structure
 
 ```text
 public/              Static images, Open Graph assets, and CV document
-scripts/             Local Next.js launch helpers
-src/app/             Routes, layouts, metadata, and API handlers
+scripts/             Local launch helpers
+src/app/             Routes, layouts, and metadata
 src/components/      Reusable interface and page components
-src/content/         Portfolio, product, service, CV, and insight content
+src/content/         Portfolio, product, service, and CV content
 src/lib/             SEO, fonts, validation, and shared utilities
 src/styles/          Global styles and design tokens
 ```
@@ -37,7 +33,6 @@ src/styles/          Global styles and design tokens
 
 ```bash
 npm ci
-cp .env.example .env.local
 npm run dev
 ```
 
@@ -51,7 +46,7 @@ Open `http://localhost:3000`.
 - `NEXT_PUBLIC_SITE_URL` — canonical production URL
 - `NEXT_PUBLIC_SITE_NAME` — public site name
 
-Never expose `RESEND_API_KEY` through a `NEXT_PUBLIC_` variable or commit `.env.local`.
+Never commit `.env.local`.
 
 ## Quality checks
 
@@ -68,7 +63,7 @@ Most portfolio content is maintained in `src/content/`. Keep public claims, date
 
 ## Deployment
 
-The application is suitable for Vercel or another Node.js-compatible host. Configure production environment variables in the hosting platform, set `NEXT_PUBLIC_SITE_URL` to the canonical HTTPS URL, and verify contact-form delivery after deployment.
+The application is suitable for Vercel or another Node.js-compatible host. Configure production environment variables in the hosting platform, set `NEXT_PUBLIC_SITE_URL` to the canonical HTTPS URL.
 
 ## Security
 

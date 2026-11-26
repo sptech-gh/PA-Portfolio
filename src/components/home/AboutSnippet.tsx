@@ -17,7 +17,7 @@ export function AboutSnippet() {
             <Divider className="mb-8 border-border lg:hidden" />
             <p className="text-lead text-text-secondary">
               I am a software developer and digital product builder based in Kumasi, Ghana. I
-              founded SPtech Ghana in 2021 to build practical technology for businesses and
+              founded Apexkensa in 2021 to build practical technology for businesses and
               organizations — custom web systems, data-driven applications and digital products
               that solve real operational problems.
             </p>

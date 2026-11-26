@@ -5,7 +5,6 @@ import { ServicesPreview } from '@/components/home/ServicesPreview'
 import { ProductsPreview } from '@/components/home/ProductsPreview'
 import { ProcessSteps } from '@/components/home/ProcessSteps'
 import { AboutSnippet } from '@/components/home/AboutSnippet'
-import { InsightsPreview } from '@/components/home/InsightsPreview'
 import { FinalCTA } from '@/components/home/FinalCTA'
 
 export default function HomePage() {
@@ -18,7 +17,6 @@ export default function HomePage() {
       <ProductsPreview />
       <ProcessSteps />
       <AboutSnippet />
-      <InsightsPreview />
       <FinalCTA />
     </>
   )

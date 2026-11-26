@@ -1,4 +1,4 @@
-﻿import Link from 'next/link'
+import Link from 'next/link'
 import { Container } from '@/components/ui/Container'
 import { GithubIcon, LinkedinIcon } from '@/components/ui/BrandIcons'
 import { NAV_ITEMS, OWNER_INITIALS, OWNER_FULL_NAME, socialLinks } from '@/lib/site'
@@ -67,11 +67,10 @@ export function Footer() {
 
         <Divider className="my-8" />
 
-        <div className="flex flex-col gap-2 text-[13px] text-text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="text-[13px] text-text-muted">
           <p>
             © {year} {OWNER_FULL_NAME}. All rights reserved.
           </p>
-          <p>Built with Next.js</p>
         </div>
       </Container>
     </footer>

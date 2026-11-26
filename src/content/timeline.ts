@@ -26,10 +26,10 @@ export const timeline: TimelineEntry[] = [
   },
   {
     year: '2021',
-    title: 'Founded SPtech Ghana',
+    title: 'Founded Apexkensa',
     subtitle: 'Founder & Lead Developer',
     description:
-      'Started an independent software development practice, building systems and digital products for businesses and organizations.',
+      'Design, build, and ship custom web applications and operational platforms for SMEs and corporate organizations across Ghana.',
   },
   {
     year: '2022',

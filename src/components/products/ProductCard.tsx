@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { ChevronRight } from 'lucide-react'
 import { type Product } from '@/types'
 import { cn } from '@/lib/utils'
@@ -53,18 +54,32 @@ export function ProductCard({ product, className }: { product: Product; classNam
         className,
       )}
     >
-      <CoverPlaceholder
-        initials={initials}
-        gradient={
-          isEducation
-            ? placeholderGradients.education
-            : isHealthcare
-              ? placeholderGradients.healthcare
-              : placeholderGradients.marketplace
-        }
-        variant={isEducation ? 'bars' : 'grid'}
-        className="aspect-[16/9] w-full"
-      />
+      {product.coverImage ? (
+        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-md border border-border-subtle">
+          <div className="h-full w-full transition-transform duration-500 group-hover:scale-[1.03]">
+            <Image
+              src={product.coverImage}
+              alt={`${product.name} screenshot`}
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover object-top"
+            />
+          </div>
+        </div>
+      ) : (
+        <CoverPlaceholder
+          initials={initials}
+          gradient={
+            isEducation
+              ? placeholderGradients.education
+              : isHealthcare
+                ? placeholderGradients.healthcare
+                : placeholderGradients.marketplace
+          }
+          variant={isEducation ? 'bars' : 'grid'}
+          className="aspect-[16/9] w-full"
+        />
+      )}
       <div className="mt-5 flex flex-1 flex-col">
         <div className="flex items-start justify-between gap-3">
           <h3 className="font-heading text-[26px] font-semibold leading-tight text-text-primary md:text-[32px]">

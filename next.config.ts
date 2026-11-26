@@ -1,10 +1,8 @@
 import type { NextConfig } from 'next'
-import createMDX from '@next/mdx'
 
 const nextConfig: NextConfig = {
-  pageExtensions: ['tsx', 'ts', 'mdx', 'md'],
+  // Hides the Next.js "N" indicator shown in the corner during local development.
+  devIndicators: false,
 }
 
-const withMDX = createMDX({})
-
-export default withMDX(nextConfig)
+export default nextConfig

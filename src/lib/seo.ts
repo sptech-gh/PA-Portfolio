@@ -4,6 +4,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim() || 'https://prosperami.
 
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  icons: { icon: '/brand/favicon.svg' },
   title: {
     default: 'Prosper Ami — Software Developer & Digital Product Builder',
     template: '%s · Prosper Ami',

@@ -24,7 +24,7 @@ export interface Project {
   coverImage?: string;
   screenshots?: string[];
   externalUrl?: string;
-  year: number;
+  year?: number;
 }
 
 export interface Service {
@@ -53,16 +53,6 @@ export interface TimelineEntry {
   title: string;
   subtitle?: string;
   description?: string;
-}
-
-export interface InsightMeta {
-  slug: string;
-  title: string;
-  excerpt: string;
-  publishedAt: string;
-  readingTime?: string;
-  tags: string[];
-  featured: boolean;
 }
 
 export interface CVExperience {

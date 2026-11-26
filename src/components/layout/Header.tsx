@@ -23,7 +23,7 @@ export function Header() {
   }, []);
 
   const isActive = (href: string) =>
-    href === "/work" || href === "/insights"
+    href === "/work"
       ? pathname === href || pathname.startsWith(`${href}/`)
       : pathname === href;
 

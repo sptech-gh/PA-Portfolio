@@ -47,7 +47,8 @@ export function CaseStudyLayout({ project }: { project: Project }) {
 
       <header className="mt-8 max-w-3xl">
         <p className="text-eyebrow text-text-muted">
-          {project.category} · {project.year}
+          {project.category}
+          {project.year ? ` · ${project.year}` : ''}
         </p>
         <h1 className="mt-3 font-heading text-4xl font-bold leading-tight text-text-primary md:text-5xl">
           {project.title}
@@ -78,7 +79,7 @@ export function CaseStudyLayout({ project }: { project: Project }) {
               alt={`${project.title} cover`}
               fill
               sizes="(max-width: 1152px) 100vw, 1152px"
-              className="object-cover"
+              className="object-cover object-top"
             />
           </div>
         ) : (

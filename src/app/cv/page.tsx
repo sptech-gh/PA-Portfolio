@@ -53,20 +53,19 @@ export default function CvPage() {
             Curriculum vitae
           </h1>
         </div>
-        {/* TODO: Owner to place the real CV PDF at public/documents/cv.pdf */}
         <Button href="/documents/cv.pdf" variant="primary" className="no-print">
           <Download aria-hidden className="h-4 w-4" />
           Download CV
         </Button>
       </header>
 
-      <CvSection heading="Profile">
+      <CvSection heading="Professional Summary">
         <p className="whitespace-pre-line text-[17px] leading-[1.7] text-text-secondary">
           {cvProfile}
         </p>
       </CvSection>
 
-      <CvSection heading="Core Skills">
+      <CvSection heading="Core Competencies">
         <ul className="grid gap-x-8 gap-y-2 text-[15px] text-text-secondary md:grid-cols-2">
           {coreSkills.map((s) => (
             <li key={s}>{s}</li>
@@ -108,7 +107,7 @@ export default function CvPage() {
               <li key={p.slug}>
                 <p className="text-[15px]">
                   <span className="font-heading font-semibold text-text-primary">{p.title}</span>
-                  <span className="text-text-muted"> · {p.year} — </span>
+                  <span className="text-text-muted">{p.year ? ` · ${p.year} — ` : ' — '}</span>
                   <span className="text-text-secondary">{p.shortDescription}</span>
                 </p>
               </li>

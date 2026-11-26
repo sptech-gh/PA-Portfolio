@@ -21,9 +21,21 @@ export const products: Product[] = [
       'A school management platform designed around the operational realities of private basic schools in Ghana.',
     category: 'Education Technology',
     status: 'live',
-    coverImage: undefined, // TODO: Owner to supply product visual
+    coverImage: '/images/projects/kensa-sms.webp',
     externalUrl: 'https://kensa-sms.vercel.app/login',
     featured: true,
+  },
+  {
+    slug: 'ecclesia-cms',
+    name: 'The Ecclesia CMS',
+    tagline: 'Every name known. No one forgotten.',
+    description:
+      'A church management system with a secure staff sign-in and a dashboard for managing the church community.',
+    category: 'Church Technology',
+    status: 'live',
+    coverImage: '/images/projects/ecclesia-cms.webp',
+    externalUrl: 'https://apexkensa.tech',
+    featured: false, // listed on /products; keeps the home preview a 2x2 grid
   },
   {
     slug: 'ghdata-market',
@@ -33,7 +45,7 @@ export const products: Product[] = [
       'A digital marketplace for mobile data and digital services with integrated payments, supplier connections and agent-based distribution.',
     category: 'Commerce & Payments',
     status: 'live',
-    coverImage: undefined, // TODO: Owner to supply product visual
+    coverImage: '/images/projects/ghdata-market.webp',
     externalUrl: 'https://ghdata-market.vercel.app/login',
     featured: true,
   },

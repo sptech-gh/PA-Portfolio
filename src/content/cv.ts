@@ -1,61 +1,65 @@
 import { CVExperience, CVEducation } from '@/types'
 
-// Profile
+// Professional Summary
 export const cvProfile = `
-Software Developer and Digital Product Builder with experience across full-stack web
-development, data analysis and applied machine learning. Founder and Lead Developer at
-SPtech Ghana, delivering custom software solutions for SMEs and organizations across Ghana
-since 2021. I build practical technology that solves real operational problems — from
-hospital management systems and school platforms to digital marketplaces and data-driven
-applications.
+Full-Stack Software Developer designing, building, and deploying production web applications,
+management systems, and applied machine learning solutions since 2021. Founder and Software
+Developer at Apexkensa, delivering full-lifecycle software across healthcare, education,
+logistics, agriculture, and commerce using TypeScript, JavaScript, Python, PHP, React,
+Next.js, Node.js, and relational/NoSQL databases. Leverages AI-assisted engineering tools
+(Claude, Codex, Antigravity) to accelerate architecture, implementation, and debugging while
+maintaining high standards for code quality, performance, and reliability.
 `.trim()
 
-// Core skills
+// Core Competencies
 export const coreSkills = [
-  'Full-Stack Web Development',
+  'Full-Stack Web Application Development',
   'Software Architecture & System Design',
-  'AI & Machine Learning',
-  'Digital Product Development',
-  'Technology Consulting',
-  'Team Leadership & Project Delivery',
+  'AI-Assisted Development & Generative AI',
+  'Applied Machine Learning & Data Analysis',
+  'End-to-End Product Development',
+  'Technical Leadership & Project Delivery',
 ]
 
-// Experience
+// Professional Experience
 export const experience: CVExperience[] = [
   {
     title: 'Founder & Software Developer',
-    organization: 'SPtech Ghana',
+    organization: 'Apexkensa',
     period: 'September 2021 – Present',
     description:
-      'Founded and lead a software development practice delivering custom web applications and systems for SMEs and corporate organizations across Ghana.',
+      'Design, build, and ship custom web applications and operational platforms for SMEs and corporate organizations across Ghana.',
     highlights: [
-      'Designed and built scalable systems including hospital management, school management and digital marketplace platforms',
-      'Managed full project lifecycles from requirements through deployment, ensuring user-centered design and technical quality',
-      'Led and mentored a team of junior developers; introduced optimization practices improving application performance by 25%',
-      'Delivered solutions across healthcare, education, logistics, agriculture and commerce sectors',
+      'Architected and developed scalable production platforms—including hospital management, school management, and digital marketplace systems—serving organizations across healthcare, education, logistics, agriculture, and commerce',
+      'Owned the full software development lifecycle (SDLC) from requirements analysis and system design through deployment, maintaining technical quality and user-centered design',
+      'Led and mentored junior developers while introducing optimization practices that improved application performance by 25%',
+      'Integrated AI development tools (Claude, Codex, Antigravity) into daily engineering workflows to accelerate prototyping, refactoring, and debugging while maintaining production code quality',
+      'Partnered with business and organizational stakeholders to translate complex operational workflows into maintainable web software',
     ],
   },
   {
     title: 'Team Lead',
     organization: 'SolveIT Ghana',
     period: 'May 2018 – March 2020',
-    description: 'Supervised IT support operations and coordinated service delivery for clients.',
+    description:
+      'Supervised IT support operations and coordinated technical service delivery for client organizations.',
     highlights: [
-      'Implemented workflow improvements that increased team efficiency by 30%',
-      'Trained and onboarded technical staff in IT systems, troubleshooting and customer support',
-      'Managed system backups and data recovery protocols',
+      'Streamlined support workflows and operational processes, increasing team efficiency by 30%',
+      'Trained and onboarded technical staff on IT systems, structured troubleshooting, and client support standards',
+      'Administered system backup schedules and data recovery protocols to safeguard business continuity and data integrity',
     ],
   },
   {
     title: 'Administrator & ICT Educator',
     organization: 'The Rohi School',
     period: 'January 2016 – April 2018',
-    description: 'Managed school administrative functions and taught ICT to junior students.',
+    description:
+      'Directed school administrative operations and delivered ICT curriculum instruction to junior students.',
     highlights: [
-      'Guided over 30 students to strong performance in final examinations',
-      'Managed administrative functions including budgeting and staff supervision',
-      'Introduced digital tools for attendance and reporting, reducing manual errors by 40%',
-      'Awarded Best ICT Educator (2018)',
+      'Introduced digital tools for attendance tracking and academic reporting, reducing manual administrative errors by 40%',
+      'Managed core administrative functions including budgeting and staff supervision',
+      'Instructed and mentored 30+ students in ICT fundamentals, supporting strong outcomes in final examinations',
+      'Awarded Best ICT Educator (2018) for instructional excellence',
     ],
   },
 ]
@@ -63,18 +67,19 @@ export const experience: CVExperience[] = [
 // Education
 export const education: CVEducation[] = [
   {
-    qualification: 'Bachelor of Science — Computer Science and Information Systems',
+    qualification: 'Bachelor of Science in Computer Science and Information Systems',
     institution: 'Data Link Institute, Tema',
     year: 'April 2022',
-    notes: 'Relevant coursework: Database Systems, Software Engineering, Data Structures, AI Concepts',
+    notes:
+      'Relevant Coursework: Database Systems, Software Engineering, Data Structures, Artificial Intelligence Concepts',
   },
   {
-    qualification: 'Certificate of Higher Education — System Support and Analysis',
+    qualification: 'Certificate of Higher Education in System Support and Analysis',
     institution: 'Data Link Institute, Tema',
     year: 'December 2007',
   },
   {
-    qualification: 'Certificate — General Science',
+    qualification: 'Certificate in General Science',
     institution: 'Tema Methodist Day Secondary School',
     year: 'September 2002',
   },
@@ -87,41 +92,50 @@ export const certifications: CVEducation[] = [
     institution: 'Thrive Africa EduTech',
     year: 'June 2026',
     notes:
-      '12-week professional program (36 hours). Modules: Generative AI Fundamentals, AI Fundamentals, Text Generation with GPT Models, Mastering Prompt Engineering, Advanced Prompting Techniques, Image Generation with GAN, Stable Diffusion & DALL·E, Multimodal Generative AI, Fine-Tuning AI Models, Evaluating Generative Models, Deployment Strategies. All modules passed. Final project completed. ID: TA/GA/25/504',
+      '12-week professional program (36 hours; Credential ID: TA/GA/25/504). Completed all modules and final project covering Generative AI Fundamentals, Text Generation with GPT Models, Prompt Engineering, Advanced Prompting Techniques, Image Generation (GAN, Stable Diffusion, DALL·E), Multimodal Generative AI, Model Fine-Tuning, Evaluation, and Deployment Strategies.',
   },
   {
     qualification: 'Machine Learning & AI',
     institution: 'Thrive Africa',
     year: 'April 2025',
     notes:
-      'Applied ML training including customer ticket classification project using Python and Scikit-learn',
+      'Applied machine learning training including an end-to-end customer support ticket classification project built with Python and Scikit-learn.',
   },
 ]
 
-// Technical skills by category
+// Technical Skills by Category
 export const technicalSkills = {
   languages: ['Python', 'JavaScript', 'TypeScript', 'PHP', 'SQL', 'HTML', 'CSS'],
   frameworks: ['Next.js', 'React', 'Node.js', 'Express.js', 'CodeIgniter', 'Bootstrap'],
   databases: ['MySQL', 'MongoDB', 'PostgreSQL'],
-  tools: ['Git', 'GitHub', 'Vercel', 'WordPress'],
-  aiml: ['Machine Learning', 'Scikit-learn', 'Generative AI', 'Prompt Engineering', 'Data Analysis'],
+  tools: ['Git', 'GitHub', 'Vercel', 'WordPress', 'Claude', 'Codex', 'Antigravity'],
+  aiml: [
+    'AI-Assisted Development',
+    'Machine Learning',
+    'Natural Language Processing (NLP)',
+    'Scikit-learn',
+    'NLTK',
+    'Generative AI',
+    'Prompt Engineering',
+    'Data Analysis',
+  ],
   other: ['REST API Design', 'API Integration', 'System Architecture', 'Full-Stack Development'],
 }
 
-// Research / ML projects (GitHub references per supplement §14 — only these two)
+// Research & ML Projects
 export const researchProjects = [
   {
     title: 'Customer Ticket Classification Model',
     context: 'Thrive Africa Internship — April 2025',
     description:
-      'Built and optimized a supervised machine learning model using Python and Scikit-learn to classify customer support tickets and automate helpdesk routing. Contributed to feature engineering and model evaluation pipelines.',
+      'Developed and optimized a supervised machine learning classification model in Python and Scikit-learn to automate customer support ticket categorization and helpdesk routing; contributed to feature engineering and model evaluation pipelines.',
     url: 'https://github.com/sptech-gh/Thrive_Internship_ML_A',
   },
   {
     title: 'Hotel Recommendation System',
     context: 'Personal Project',
     description:
-      'An NLP-based recommendation system using Python, NLTK and Scikit-learn to surface hotel insights from unstructured review data.',
+      'Built a natural language processing (NLP) recommendation system using Python, NLTK, and Scikit-learn to extract structured hotel insights from unstructured customer review data.',
     url: 'https://github.com/sptech-gh/Hotel-Recommendation-System-NLP',
   },
 ]
